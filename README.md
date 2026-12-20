@@ -1,6 +1,6 @@
 # k-video-vtt
 
-K1598 · 网页字幕 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1598 · 网页字幕 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K WebVTT (.vtt) 网页字幕头与时间轴校验器，强制 WEBVTT 魔数头、有效百分比行位(0..100)与严格起止时间。
 
@@ -11,7 +11,7 @@ K1598 · 网页字幕 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import video_vtt;`：
 
 ```sh
-k add kense-labs/k-video-vtt --version "^0.1.0"
+k add kense-labs/k-video-vtt --version "^0.1.1"
 k lock
 k audit
 ```
