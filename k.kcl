@@ -1,6 +1,6 @@
 package {
     name = "video_vtt"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1598 K 网页字幕 (图形与媒体 / 视频与字幕)"

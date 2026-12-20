@@ -1,7 +1,7 @@
 namespace video_vtt;
 
 import std;
-import .internal.core;
+import .internal.video_vtt_core;
 
 struct VttCueSpec {
     start_ms: i64 = 500,
@@ -25,7 +25,7 @@ fn vtt_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn parse_web_cues(header: const u8[:], req: VttCueSpec&) -> VttCue {
-    if !core::is_webvtt_header(header) {
+    if !video_vtt_core::is_webvtt_header(header) {
         return VttCue { ok: false, rc: 1, .. };
     }
     if req.start_ms < 0 || req.end_ms <= req.start_ms {

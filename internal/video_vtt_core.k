@@ -1,4 +1,4 @@
-namespace core;
+namespace video_vtt_core;
 
 import std;
 
