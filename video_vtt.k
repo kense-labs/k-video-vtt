@@ -16,7 +16,7 @@ struct VttCue {
     line_pct:    i64  = 0,
 }
 
-fn vtt_diagnostic(rc: i64) -> const u8[:] {
+inline fn vtt_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "missing_webvtt_header"; }
     if rc == 2 { return "invalid_cue_time_range"; }
@@ -24,7 +24,7 @@ fn vtt_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn parse_web_cues(header: const u8[:], req: VttCueSpec&) -> VttCue {
+inline fn parse_web_cues(header: const u8[:], req: VttCueSpec&) -> VttCue {
     if !video_vtt_core::is_webvtt_header(header) {
         return VttCue { ok: false, rc: 1, .. };
     }
